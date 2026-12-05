@@ -7,7 +7,7 @@ const {
 const fs = require("node:fs");
 const path = require("node:path");
 
-const TOKEN = process.env.DISCORD_TOKEN;
+const TOKEN = "حط_توكن_البوت_هنا";
 const ADMIN_ROLE_ID = process.env.ADMIN_ROLE_ID || "";
 const DATA_FILE = path.join(__dirname, "data.json");
 if (!TOKEN) {
