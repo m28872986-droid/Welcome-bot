@@ -7,8 +7,8 @@ const {
 const fs = require("node:fs");
 const path = require("node:path");
 
-const TOKEN = "حط_توكن_البوت_هنا";
-const ADMIN_ROLE_ID = process.env.ADMIN_ROLE_ID || "";
+const TOKEN = "MTU0Nzg4OTU1NTQ0MzgxMDMzNA.G2OEe4.wt5UNQpTiVsydwXOGZ_pxvF-ozLWSLsFPl7qpc";
+const ADMIN_ROLE_ID = "1565048823989149928";
 const DATA_FILE = path.join(__dirname, "data.json");
 if (!TOKEN) {
   console.error("لم يتم العثور على رمز البوت داخل ملف .env");
