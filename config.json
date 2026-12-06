@@ -1,4 +1,0 @@
-{
-  "ticketPanelImage": "ticket-panel.png",
-  "note": "Set the bot token as DISCORD_TOKEN in your hosting environment. Ticket channel/role IDs are configured in ticket-system.js."
-}
