@@ -12,7 +12,7 @@ This is a separate ticket bot project. It does not import or modify Yovn System.
 
 ## Emoji handling
 Ticket buttons look up custom server emojis by their names: `Claim`, `Change`, `Close`, `ReopenTicket`, `Rating`, `Remove`, and `allow`.
-The dropdown looks up `emoji_4`. The bot must be in the server and able to access those emojis. The code finds their IDs automatically from the server emoji cache; you do not need to type emoji IDs.
+The dropdown looks up `Rename`. The bot must be in the server and able to access those emojis. The code finds their IDs automatically from the server emoji cache; you do not need to type emoji IDs.
 If a named custom emoji is missing, the corresponding button is shown without that custom emoji.
 
 ## Important
