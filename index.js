@@ -6,7 +6,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 
 const TOKEN = process.env.DISCORD_TOKEN;
-const ADMIN_ROLE_ID = "1565048823989149928";
+const ADMIN_ROLE_ID = "1564995609545547836";
 const DATA_FILE = path.join(__dirname, "data.json");
 if (!TOKEN) {
   console.error("لم يتم العثور على DISCORD_TOKEN في إعدادات الاستضافة (Environment Variables).");
